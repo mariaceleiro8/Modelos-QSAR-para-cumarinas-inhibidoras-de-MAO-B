@@ -1,0 +1,10 @@
+A la hora de formar las series de compuestos para elaborar nuestro modelo, es
+importante saber que la serie de validación externa no requiere un número
+predeterminado de moléculas, además, se eligen al azar e incluso pueden ser otras
+diferentes a las que hemos escogido para formar nuestra base de datos. En cuanto a
+la serie de validación interna, debe estar constituida por el 20% de la base de datos
+total y ser representativa de la misma.
+A continuación, se definieron 7 clústeres en función de las actividades que
+presentaban. Para tener resultados más equitativos, se contabilizaron el número de
+compuestos por clúster, se calculó el porcentaje del total que representaban y el
+porcentaje de moléculas a eliminar de cada clúster.
