@@ -1,0 +1,23 @@
+En este caso, se partió de una base de datos propia elaborada en nuestro laboratorio 
+de la cual se escogieron las moléculas sustituidas en la posición 3, y con sustituyentes 
+a mayores en otras posiciones del anillo de cumarina.
+A continuación, con ayuda de la base de datos de SciFinder nos cercioramos de que
+no existen más moléculas que nos puedan ser de interés para nuestro trabajo. Para
+ello, con la opción de dibujar una molécula, representamos el esqueleto común de
+cumarina y refinamos buscando sólo aquellos compuestos que tengan actividad de
+inhibición enzimática. Finalmente seleccionamos los iMAO-B y los añadimos a
+nuestra base de datos.
+Otra condición a mayores fue que todos los compuestos fuesen analizados frente a
+MAO-B, bajo el mismo ensayo biológico y que estuviesen perfectamente
+caracterizados con datos de RMN-1H.
+Con los datos que hemos ido recopilando elaboramos una tabla general en la que
+incorporamos una serie de columnas:
+a) El identificador (un número para identificarlo en la lista)
+b) El código SMILES
+c) Nombre IUPAC
+d) Log P
+e) Clase
+f) La actividad en IC50 en μM
+g) pIC50= -log IC50
+h) Ki= IC50/(S/(KM+1))
+i) pKi= -log Ki
