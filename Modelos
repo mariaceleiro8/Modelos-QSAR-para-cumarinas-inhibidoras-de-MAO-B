@@ -1,0 +1,16 @@
+Se selección los 50DM con los que serán elaborados los árboles de decisión y a continuación se procederá al cálculo de los mismos
+
+Se llevó a cabo el proceso de selección de variables aplicando el
+algoritmo "mínima Redundancia-Máxima Relevancia" (mRMR) basado en la
+Correlación de Pearson y la Información Mutua. Así, se seleccionaron los 50
+descriptores que menor correlación presentaban entre ellos y con los cuales
+relacionaremos la actividad de los compuestos
+
+Árboles de decisión
+Se trata de modelos que presentan estructuras en forma de árbol y que representan
+conjuntos de decisiones. Estas decisiones dan lugar a reglas que nos permiten
+clasificar conjuntos de datos. Los árboles de decisión se basan en la lógica de las
+probabilidades aplicada a las alternativas de decisión. Así, el tronco del árbol va ser
+el punto de partida y las ramas muestran la probabilidad del primer acontecimiento
+en dos efectos posibles, algunos de los cuales conducen a otros acontecimientos de
+probabilidad y a puntos de decisión
